@@ -1,0 +1,6 @@
+# Allowlist only the public client identity and documentation.
+*
+!.gitignore
+!README.md
+!undermind-client.json
+!.nojekyll
